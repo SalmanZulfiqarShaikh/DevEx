@@ -151,8 +151,7 @@ DevEx was built by 5 CS students from UBIT, University of Karachi:
 1. Muhammad Salman — GitHub: https://github.com/SalmanZulfiqarShaikh
 2. Fasih Dagia — GitHub: https://github.com/FasihDagia
 3. Hussain Abbas — GitHub: https://github.com/hussainabbas6706
-4. Hassan Raza — GitHub: https://github.com/hassanrazaai33-star
-5. Aun Raza — GitHub: https://github.com/Muhammad-Aun-Noorani
+Aun and Hassan arent on GitHub yet
 
 Repository: https://github.com/SalmanZulfiqarShaikh/DevEx
 
