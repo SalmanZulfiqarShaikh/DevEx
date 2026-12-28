@@ -46,6 +46,7 @@ app.use('/payments',  paymentRoutes);
 app.use('/purchases', require('./routes/purchaseRoutes'));
 app.use('/cards', require('./routes/cardRoutes'));
 app.use('/chat', require('./routes/chatRoutes'));
+app.use('/api/chatbot', require('./routes/chatbot'));
 app.use('/favorites', require('./routes/favoritesRoutes'));
 app.use('/profile', require('./routes/userProfileRoutes'));
 

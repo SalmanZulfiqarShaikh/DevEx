@@ -1,18 +1,22 @@
+# fly.toml app configuration file generated for devex-backend-pk on 2026-12-27T18:17:37+05:00
+#
+# See https://docs.fly.io/reference/configuration for information about how to use this file.
+#
 
-app = "devex-backend-pk"
-primary_region = "sin"
+app = 'devex-backend-pk'
+primary_region = 'sin'
 
 [build]
-  dockerfile = "Dockerfile"
+  dockerfile = 'Dockerfile'
 
 [http_service]
   internal_port = 3000
   force_https = true
-  auto_stop_machines = "stop"
+  auto_stop_machines = 'stop'
   auto_start_machines = true
   min_machines_running = 0
 
 [[vm]]
-  memory = "512mb"
-  cpu_kind = "shared"
+  memory = '512mb'
+  cpu_kind = 'shared'
   cpus = 1
