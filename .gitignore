@@ -1,11 +1,40 @@
+
 # Backend
 Backend/node_modules/
 Backend/.env
+Backend/.env.*
+!Backend/.env.example
 
 # Frontend
 FrontEnd/node_modules/
 FrontEnd/.env
+FrontEnd/.env.*
+!FrontEnd/.env.example
 
-# General
-node_modules/
+# General environment files
 .env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# User uploads and generated data
+Backend/public/uploads/*
+!Backend/public/uploads/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
